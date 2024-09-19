@@ -1,4 +1,4 @@
-* * * * * * * * * * * * * * * * * * * * * * * ### ************CloudGenius Node.js CI/CD Pipeline with EKS & Docker **********🚀*** * * * * * * * * * * * * * * * * * * * 
+### ************CloudGenius Node.js CI/CD Pipeline with EKS & Docker 🚀*** 
 ### Welcome to the CloudGenius Node.js Continuous Integration/Continuous Deployment (CI/CD) pipeline. This project demonstrates a fully automated, production-ready pipeline using Jenkins, Amazon Elastic Kubernetes Service (EKS), and Docker to deploy and manage Node.js applications.
 
 This project offers speed, scalability, and reliability, making it an ideal template for high-performing development teams and cloud-based projects. Whether you're a student or an enterprise client, our solution combines the latest DevOps practices to deliver excellence.
