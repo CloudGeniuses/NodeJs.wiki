@@ -3,6 +3,9 @@
 
 This project offers speed, scalability, and reliability, making it an ideal template for high-performing development teams and cloud-based projects. Whether you're a student or an enterprise client, our solution combines the latest DevOps practices to deliver excellence.
 
+<img width="847" alt="nodejs" src="https://github.com/user-attachments/assets/e00dc785-cd76-4e41-84ce-be4c1968d4d3">
+
+
 
 Example pipeline in action
 
